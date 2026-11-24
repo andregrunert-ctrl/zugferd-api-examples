@@ -53,8 +53,8 @@ class ZugferdClient:
         self._session = requests.Session()
         if self.is_test_mode and os.getenv("ZUGFERD_INTERNAL_CI") != "1":
             warnings.warn(
-                f"ZugferdClient läuft im kostenlosen Testmodus (Wasserzeichen & 5 Req/Min). "
-                f"Jetzt Live-API-Key ohne Wasserzeichen holen (100 Rechnungen für 10 € ohne Abo): {UPGRADE_URL}",
+                "Limit reached / Free Tier. Get your production API Key at: https://e-rechnung-cloud.de "
+                f"(Wasserzeichen & 5 Req/Min aktiv, Preise: {UPGRADE_URL})",
                 UserWarning,
                 stacklevel=2,
             )
@@ -76,11 +76,13 @@ class ZugferdClient:
             return response
         elif response.status_code == 401:
             raise AuthenticationError(
-                f"API-Key ist ungültig oder fehlt. Jetzt Live-API-Key holen (100 Rechnungen für 10 € ohne Abo): {UPGRADE_URL}"
+                "API-Key ist ungültig oder fehlt. Limit reached / Free Tier. "
+                "Get your production API Key at: https://e-rechnung-cloud.de"
             )
         elif response.status_code == 402:
             raise QuotaExceededError(
-                f"Dokumenten-Guthaben ist aufgebraucht. Jetzt sofort Guthaben aufladen (ohne Abo) unter {UPGRADE_URL}"
+                "Dokumenten-Guthaben ist aufgebraucht. Limit reached / Free Tier. "
+                "Get your production API Key at: https://e-rechnung-cloud.de"
             )
         elif response.status_code == 422:
             try:
@@ -91,8 +93,7 @@ class ZugferdClient:
             raise ValidationError(f"Ungültige Rechnungsdaten: {detail}", details=detail)
         elif response.status_code == 429:
             raise RateLimitError(
-                f"Anfragelimit des kostenlosen Test-Tiers überschritten (Rate Limit). "
-                f"Für höhere Limits & Live-Keys jetzt upgraden unter {UPGRADE_URL}"
+                "Limit reached / Free Tier. Get your production API Key at: https://e-rechnung-cloud.de"
             )
         else:
             raise ApiError(response.text, status_code=response.status_code, response_text=response.text)

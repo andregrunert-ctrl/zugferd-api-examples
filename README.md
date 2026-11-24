@@ -1,6 +1,7 @@
 # zugferd-client
 
 [![PyPI version](https://img.shields.io/badge/pypi-v0.2.1-blue.svg)](https://pypi.org/project/zugferd-client/)
+[![andregrunert-ctrl/zugferd-api-examples MCP server](https://glama.ai/mcp/servers/andregrunert-ctrl/zugferd-api-examples/badges/score.svg)](https://glama.ai/mcp/servers/andregrunert-ctrl/zugferd-api-examples)
 [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://pypi.org/project/zugferd-client/)
 [![MCP Server](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-green.svg)](https://e-rechnung-cloud.de)
 [![Online Validator](https://img.shields.io/badge/Online%20Validator-Kostenlos%20testen-success.svg)](https://e-rechnung-cloud.de/validator)
@@ -14,6 +15,8 @@
 Der offizielle, leichtgewichtige Python-Client für die [E-Rechnung API](https://e-rechnung-cloud.de). 
 
 > 🔍 **Kostenloser Online-Validator:** Teste und validiere deine ZUGFeRD- & XRechnung-Dateien direkt im Browser ohne Registrierung: [e-rechnung-cloud.de/validator](https://e-rechnung-cloud.de/validator)
+>
+> ☁️ **Try it live without coding in the Apify Cloud:** Nutze die ZUGFeRD & XRechnung E-Invoice Suite direkt als Cloud-Actor ohne eigene Code-Umgebung: [apify.com/AGrunert/german-e-invoice-zugferd-xrechnung-suite](https://apify.com/AGrunert/german-e-invoice-zugferd-xrechnung-suite)
 
 Erstelle, verarbeite und validiere rechtskonforme elektronische Rechnungen nach **EN 16931** (ZUGFeRD 2.2 / Factur-X & XRechnung) mit nur 3 Zeilen Python-Code.
 
