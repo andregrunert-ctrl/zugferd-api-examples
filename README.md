@@ -186,7 +186,7 @@ Oder alternativ direkt via Python:
 
 ## 🔑 Eigener API-Key & Produktion (Sofort-Upgrade ohne Abo)
 
-Für produktive Rechnungen **ohne Test-Wasserzeichen** und mit vollem Rate-Limit (`100 Req/Min`) holst du dir in 30 Sekunden deinen persönlichen API-Key (z. B. **100 Rechnungen für 10 € Prepaid – kein Abo!**) unter [**https://e-rechnung-cloud.de/#pricing**](https://e-rechnung-cloud.de/#pricing) und übergibst ihn per Umgebungsvariable `ZUGFERD_API_KEY`:
+Für produktive Rechnungen **ohne Test-Wasserzeichen** und mit vollem Rate-Limit (`100 Req/Min`) holst du dir in 30 Sekunden deinen persönlichen API-Key (z. B. **100 Rechnungen für 10 € Prepaid – kein Abo!**) unter [e-rechnung-cloud.de/#pricing](https://e-rechnung-cloud.de/#pricing) und übergibst ihn per Umgebungsvariable `ZUGFERD_API_KEY`:
 
 ```bash
 export ZUGFERD_API_KEY="zg_live_..."
@@ -200,7 +200,12 @@ client = ZugferdClient(api_key="zg_live_...")
 
 ## 🌐 Nützliche Links
 
-* **Live-Web-Validator:** [https://e-rechnung-cloud.de/validator](https://e-rechnung-cloud.de/validator) (Kostenlos Dateien im Browser prüfen)
+* **Live-Web-Validator:** [https://e-rechnung-cloud.de/validator](https://e-rechnung-cloud.de/validator) (Kostenlos EN 16931 & ZUGFeRD im Browser prüfen)
+* **Leitweg-ID Prüfer & Generator:** [https://e-rechnung-cloud.de/leitweg-id](https://e-rechnung-cloud.de/leitweg-id) (ISO 7064 MOD 97-10 & Bundesland-Erkennung)
+* **Wissens-Hub & Praxis-Guides:** [https://e-rechnung-cloud.de/wissen](https://e-rechnung-cloud.de/wissen) (DATEV, XRechnung REST API, Fehlercodes)
+  * [DATEV E-Rechnung & ZUGFeRD API Guide](https://e-rechnung-cloud.de/wissen/datev-e-rechnung-zugferd-api)
+  * [XRechnung REST API Guide](https://e-rechnung-cloud.de/wissen/xrechnung-rest-api)
+  * [ZUGFeRD Python API erstellen](https://e-rechnung-cloud.de/wissen/zugferd-python-api-erstellen)
 * **Interaktive API-Dokumentation (Swagger):** [https://e-rechnung-cloud.de/docs](https://e-rechnung-cloud.de/docs)
 * **Preise & Tarife:** [https://e-rechnung-cloud.de/#pricing](https://e-rechnung-cloud.de/#pricing)
 * **Tutorials:**
