@@ -16,7 +16,7 @@ from .leitweg import calculate_leitweg_id
 
 PROTOCOL_VERSION = "2024-11-05"
 SERVER_NAME = "zugferd-client"
-SERVER_VERSION = "0.2.1"
+SERVER_VERSION = "0.2.2"
 
 TOOLS = [
     {

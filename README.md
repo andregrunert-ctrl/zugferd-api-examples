@@ -1,6 +1,6 @@
 # zugferd-client
 
-[![PyPI version](https://img.shields.io/badge/pypi-v0.2.1-blue.svg)](https://pypi.org/project/zugferd-client/)
+[![PyPI version](https://img.shields.io/badge/pypi-v0.2.2-blue.svg)](https://pypi.org/project/zugferd-client/)
 [![andregrunert-ctrl/zugferd-api-examples MCP server](https://glama.ai/mcp/servers/andregrunert-ctrl/zugferd-api-examples/badges/score.svg)](https://glama.ai/mcp/servers/andregrunert-ctrl/zugferd-api-examples)
 [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://pypi.org/project/zugferd-client/)
 [![MCP Server](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-green.svg)](https://e-rechnung-cloud.de)

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zugferd-client"
-version = "0.2.1"
+version = "0.2.2"
 description = "Offizieller Python-Client & MCP-Server für die E-Rechnung API (ZUGFeRD 2.2 / Factur-X & XRechnung nach EN 16931)"
 readme = "README.md"
 requires-python = ">=3.8"
@@ -51,6 +51,8 @@ dependencies = [
 Homepage = "https://e-rechnung-cloud.de"
 Documentation = "https://e-rechnung-cloud.de/docs"
 Validator = "https://e-rechnung-cloud.de/validator"
+"Leitweg-ID" = "https://e-rechnung-cloud.de/leitweg-id"
+"Knowledge Hub" = "https://e-rechnung-cloud.de/wissen"
 Repository = "https://github.com/andregrunert-ctrl/zugferd-api-examples"
 "Bug Tracker" = "https://github.com/andregrunert-ctrl/zugferd-api-examples/issues"
 
