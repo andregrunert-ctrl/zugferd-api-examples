@@ -216,6 +216,10 @@ client = ZugferdClient(api_key="zg_live_...")
   * [WooCommerce & Shopify Guide](https://e-rechnung-cloud.de/tutorials/woocommerce-e-rechnung)
   * [Power Automate Guide](https://e-rechnung-cloud.de/tutorials/power-automate-zugferd)
 
+### 🛠️ Keine Zeit für eigenes Mapping? Schlüsselfertige Einrichtung zum Festpreis
+
+Wir richten die ZUGFeRD- & XRechnung-Anbindung (EN 16931) für deinen Shop, dein ERP oder deinen Make-/n8n-Workflow schlüsselfertig ein – inklusive 3 validierter Musterrechnungen und 100 Dokumenten Startguthaben (Paket A ab 590 € / Paket B ab 1.190 €). **0 € Anzahlung:** Du zahlst erst, nachdem du deine fertige Ergebnis-Vorschau geprüft hast. Buchungsstart ab 01.01.2027 – [jetzt unverbindlich Januar-Slot vormerken](https://e-rechnung-cloud.de/#integrations-packages).
+
 ---
 
 ## 🇬🇧 English Overview & Features
@@ -227,6 +231,10 @@ client = ZugferdClient(api_key="zg_live_...")
 * **Validation Engine:** Validate incoming PDF/A-3 and XML invoices against official XSD schemas and EN 16931 business rules.
 * **Free Online Validator:** Test your invoices instantly in your browser at [e-rechnung-cloud.de/validator](https://e-rechnung-cloud.de/validator).
 * **Zero Heavy Dependencies:** Pure Python package with fast HTTP client and typed models.
+
+### 🛠️ Done-For-You Integration Setup (Fixed Price, 0 € Deposit)
+
+Prefer a turnkey setup instead of building the CSV/JSON mapping or Make/n8n/WooCommerce flow yourself? We configure and validate your EN 16931 / ZUGFeRD / XRechnung pipeline end-to-end (including 3 validated sample invoices and 100 starter credits, starting at 590 €). **0 € upfront deposit** – pay only after reviewing your working preview. Available from Jan 1, 2027: [Reserve a January onboarding slot](https://e-rechnung-cloud.de/#integrations-packages).
 
 ---
 
