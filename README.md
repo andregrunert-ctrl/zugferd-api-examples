@@ -208,6 +208,7 @@ client = ZugferdClient(api_key="zg_live_...")
   * [ZUGFeRD Python API erstellen](https://e-rechnung-cloud.de/wissen/zugferd-python-api-erstellen)
 * **Interaktive API-Dokumentation (Swagger):** [https://e-rechnung-cloud.de/docs](https://e-rechnung-cloud.de/docs)
 * **Preise & Tarife:** [https://e-rechnung-cloud.de/#pricing](https://e-rechnung-cloud.de/#pricing)
+* **Offizielle Make.com App:** [E-Rechnung Cloud (ZUGFeRD & XRechnung) im Make-Verzeichnis](https://www.make.com/integrations) *(verifizierte App in allen Make-Zonen: Create a ZUGFeRD invoice, Validate an e-invoice, Make an API call)*
 * **Tutorials:**
   * [Python ZUGFeRD Guide](https://e-rechnung-cloud.de/tutorials/python-zugferd)
   * [Make.com No-Code Guide](https://e-rechnung-cloud.de/tutorials/make-zugferd)
@@ -232,6 +233,7 @@ Wir richten die ZUGFeRD- & XRechnung-Anbindung (EN 16931) für deinen Shop, dein
 * **XRechnung (XML-only):** Generate pure CII XML required for German public sector mandates (B2G).
 * **Validation Engine:** Validate incoming PDF/A-3 and XML invoices against official XSD schemas and EN 16931 business rules.
 * **Free Online Validator:** Test your invoices instantly in your browser at [e-rechnung-cloud.de/validator](https://e-rechnung-cloud.de/validator).
+* **Official Make.com App:** Use our verified app **„E-Rechnung Cloud (ZUGFeRD & XRechnung)“** directly across all Make zones via the [Make Integrations Directory](https://www.make.com/integrations) (*Create a ZUGFeRD invoice*, *Validate an e-invoice*, *Make an API call*).
 * **Zero Heavy Dependencies:** Pure Python package with fast HTTP client and typed models.
 
 ### 🛠️ Done-For-You Integration Setup (Fixed Price, 0 € Deposit)
