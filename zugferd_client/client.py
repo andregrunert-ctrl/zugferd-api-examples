@@ -17,6 +17,7 @@ from .leitweg import calculate_leitweg_id as _calc_leitweg_fn
 
 DEFAULT_BASE_URL = "https://e-rechnung-cloud.de"
 UPGRADE_URL = "https://e-rechnung-cloud.de/#pricing"
+DIRECT_CHECKOUT_URL = "https://e-rechnung-cloud.de/v1/invoice/billing/checkout-redirect/ondemand?utm_source=python_sdk"
 DEFAULT_TEST_KEY = "zg_test_ouroboros_001"
 
 class ZugferdClient:
@@ -53,8 +54,9 @@ class ZugferdClient:
         self._session = requests.Session()
         if self.is_test_mode and os.getenv("ZUGFERD_INTERNAL_CI") != "1":
             warnings.warn(
-                "Limit reached / Free Tier. Get your production API Key at: https://e-rechnung-cloud.de "
-                f"(Wasserzeichen & 5 Req/Min aktiv, Preise: {UPGRADE_URL})",
+                "Test-Modus aktiv (Wasserzeichen/TEST-XML & 5 Req/Min). "
+                f"100 Live-Rechnungen fuer 10 EUR (Prepaid, kein Abo) direkt freischalten: {DIRECT_CHECKOUT_URL} "
+                f"| Alle Tarife: {UPGRADE_URL}",
                 UserWarning,
                 stacklevel=2,
             )
@@ -76,13 +78,13 @@ class ZugferdClient:
             return response
         elif response.status_code == 401:
             raise AuthenticationError(
-                "API-Key ist ungültig oder fehlt. Limit reached / Free Tier. "
-                "Get your production API Key at: https://e-rechnung-cloud.de"
+                "API-Key ist ungültig oder fehlt. "
+                f"100 Live-Rechnungen fuer 10 EUR (Prepaid, kein Abo): {DIRECT_CHECKOUT_URL} | Tarife: {UPGRADE_URL}"
             )
         elif response.status_code == 402:
             raise QuotaExceededError(
-                "Dokumenten-Guthaben ist aufgebraucht. Limit reached / Free Tier. "
-                "Get your production API Key at: https://e-rechnung-cloud.de"
+                "Dokumenten-Guthaben ist aufgebraucht. "
+                f"100 Live-Rechnungen fuer 10 EUR (Prepaid, kein Abo): {DIRECT_CHECKOUT_URL} | Tarife: {UPGRADE_URL}"
             )
         elif response.status_code == 422:
             try:
@@ -93,7 +95,8 @@ class ZugferdClient:
             raise ValidationError(f"Ungültige Rechnungsdaten: {detail}", details=detail)
         elif response.status_code == 429:
             raise RateLimitError(
-                "Limit reached / Free Tier. Get your production API Key at: https://e-rechnung-cloud.de"
+                "Rate-Limit erreicht (Test-Modus: 5 Req/Min). "
+                f"100 Live-Rechnungen fuer 10 EUR (Prepaid, kein Abo): {DIRECT_CHECKOUT_URL} | Tarife: {UPGRADE_URL}"
             )
         else:
             raise ApiError(response.text, status_code=response.status_code, response_text=response.text)
