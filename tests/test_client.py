@@ -35,9 +35,14 @@ SAMPLE_INVOICE = {
 }
 
 def test_client_init():
+    import zugferd_client
+    from zugferd_client.mcp import SERVER_VERSION
     client = ZugferdClient()
     assert client.api_key == "zg_test_ouroboros_001"
     assert client.base_url == "https://e-rechnung-cloud.de"
+    assert zugferd_client.__version__ == "0.2.3"
+    assert SERVER_VERSION == "0.2.3"
+    assert client._headers()["User-Agent"] == "zugferd-client-python/0.2.3"
 
 def test_generate_invoice_and_validate():
     client = ZugferdClient()
@@ -87,6 +92,7 @@ def test_free_tier_warning_and_upgrade_links_in_errors(monkeypatch):
         warnings.simplefilter("always")
         c = ZugferdClient()
     assert any("https://e-rechnung-cloud.de" in str(w.message) for w in caught)
+    assert any("checkout-redirect/ondemand?utm_source=python_sdk" in str(w.message) for w in caught)
 
     for code, exc_cls in [(401, AuthenticationError), (402, QuotaExceededError), (429, RateLimitError)]:
         resp = requests.Response()
@@ -95,3 +101,4 @@ def test_free_tier_warning_and_upgrade_links_in_errors(monkeypatch):
         with pytest.raises(exc_cls) as exc_info:
             c._handle_response(resp)
         assert "https://e-rechnung-cloud.de/#pricing" in str(exc_info.value)
+        assert "checkout-redirect/ondemand?utm_source=python_sdk" in str(exc_info.value)

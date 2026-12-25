@@ -63,7 +63,7 @@ class ZugferdClient:
 
     def _headers(self, custom_headers: Optional[Dict[str, str]] = None) -> Dict[str, str]:
         headers = {
-            "User-Agent": "zugferd-client-python/0.2.2",
+            "User-Agent": "zugferd-client-python/0.2.3",
         }
         if self.api_key:
             headers["X-API-Key"] = self.api_key
